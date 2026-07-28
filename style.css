@@ -1,0 +1,645 @@
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    background:#f8fff8;
+    color:#333;
+    overflow-x:hidden;
+
+}
+
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+
+/* =========================
+        NAVBAR
+========================= */
+
+
+.navbar{
+
+    padding:15px 0;
+    transition:0.3s;
+
+}
+
+
+
+.navbar-brand{
+
+    font-size:28px;
+    letter-spacing:1px;
+
+}
+
+
+
+.nav-link{
+
+    font-weight:500;
+    margin-left:15px;
+    transition:0.3s;
+
+}
+
+
+
+.nav-link:hover{
+
+    color:#ffd700 !important;
+
+}
+
+
+
+#cartCount{
+
+    border-radius:50%;
+    font-size:12px;
+
+}
+
+
+
+/* =========================
+        HERO SECTION
+========================= */
+
+
+.hero{
+
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:
+
+    linear-gradient(
+    135deg,
+    #e8ffe8,
+    #ffffff
+    );
+
+}
+
+
+
+.hero h1{
+
+    font-size:55px;
+    font-weight:700;
+    color:#198754;
+    line-height:1.2;
+
+}
+
+
+
+.hero p{
+
+    font-size:18px;
+    margin-top:20px;
+    color:#555;
+    line-height:30px;
+
+}
+
+
+
+.hero .btn{
+
+    margin-top:20px;
+
+}
+
+
+
+.hero-img{
+
+    width:90%;
+    border-radius:30px;
+    box-shadow:
+    0 20px 40px rgba(0,0,0,0.15);
+    transition:0.5s;
+
+}
+
+
+
+.hero-img:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* =========================
+        FILTER SECTION
+========================= */
+
+
+.form-select{
+
+    padding:12px;
+    border-radius:15px;
+    border:1px solid #ddd;
+
+}
+
+
+
+.form-select:focus{
+
+    border-color:#198754;
+    box-shadow:none;
+
+}
+
+
+
+/* =========================
+        PRODUCT CARDS
+========================= */
+
+
+.product-card{
+
+    border:none;
+    border-radius:25px;
+    overflow:hidden;
+    background:white;
+    transition:0.4s;
+    height:100%;
+
+}
+
+
+
+.product-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,0.15);
+
+}
+
+
+
+.product-card img{
+
+    height:230px;
+    object-fit:cover;
+    transition:0.5s;
+
+}
+
+
+
+.product-card:hover img{
+
+    transform:scale(1.1);
+
+}
+
+
+
+.product-card h5{
+
+    font-weight:600;
+
+}
+
+
+
+.price{
+
+    color:#198754;
+    font-size:20px;
+    font-weight:600;
+
+}
+
+
+
+/* =========================
+        BUTTONS
+========================= */
+
+
+.btn-success{
+
+    border-radius:30px;
+    padding:10px 25px;
+    transition:0.3s;
+
+}
+
+
+
+.btn-success:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+.btn-warning{
+
+    border-radius:30px;
+
+}
+
+
+
+
+
+/* =========================
+        OFFERS
+========================= */
+
+
+.offers-section{
+
+    background:#f3fff3;
+
+}
+
+
+
+.offer-img{
+
+    height:450px;
+    object-fit:cover;
+    filter:brightness(70%);
+
+}
+
+
+
+.carousel-caption{
+
+    background:
+
+    rgba(0,0,0,0.45);
+
+    border-radius:20px;
+    padding:20px;
+
+}
+
+
+
+.carousel-caption h2{
+
+    font-size:40px;
+    font-weight:700;
+
+}
+
+
+
+/* =========================
+        CART
+========================= */
+
+
+.cart-box{
+
+    border:none;
+    border-radius:25px;
+
+}
+
+
+
+#cartItems .cart-item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+#totalAmount{
+
+    color:#198754;
+    font-weight:700;
+
+}
+
+
+
+
+
+/* =========================
+        MODAL
+========================= */
+
+
+.modal-content{
+
+    border-radius:25px;
+    border:none;
+
+}
+
+
+
+.modal-title{
+
+    color:#198754;
+    font-weight:600;
+
+}
+
+
+
+#modalImage{
+
+    max-height:300px;
+    object-fit:cover;
+
+}
+
+
+
+
+
+/* =========================
+        CONTACT
+========================= */
+
+
+.contact-section{
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #198754,
+    #0f5132
+    );
+
+}
+
+
+
+.contact-section input,
+.contact-section textarea{
+
+    border-radius:15px;
+    border:none;
+    padding:12px;
+
+}
+
+
+
+.contact-section textarea{
+
+    resize:none;
+
+}
+
+
+
+/* =========================
+        FOOTER
+========================= */
+
+
+footer{
+
+    font-size:15px;
+    letter-spacing:.5px;
+
+}
+
+
+
+
+
+/* =========================
+        SCROLLBAR
+========================= */
+
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+
+
+::-webkit-scrollbar-thumb{
+
+    background:#198754;
+    border-radius:20px;
+
+}
+
+
+
+::-webkit-scrollbar-track{
+
+    background:#eee;
+
+}
+
+
+
+
+
+/* =========================
+        ANIMATION
+========================= */
+
+
+@keyframes fadeIn{
+
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+.hero,
+.product-card,
+.offers-section{
+
+    animation:fadeIn 1s ease;
+
+}
+
+
+
+
+
+/* =========================
+        RESPONSIVE DESIGN
+========================= */
+
+
+
+@media(max-width:992px){
+
+
+.hero{
+
+    text-align:center;
+
+}
+
+
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+
+
+.hero-img{
+
+    margin-top:40px;
+
+}
+
+
+
+.navbar-nav{
+
+    text-align:center;
+
+}
+
+
+
+}
+
+
+
+
+
+@media(max-width:768px){
+
+
+.hero{
+
+    padding:50px 15px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:35px;
+
+}
+
+
+
+.offer-img{
+
+    height:250px;
+
+}
+
+
+
+.carousel-caption h2{
+
+    font-size:25px;
+
+}
+
+
+
+.product-card img{
+
+    height:180px;
+
+}
+
+
+
+}
+
+
+
+
+@media(max-width:576px){
+
+
+.hero h1{
+
+    font-size:30px;
+
+}
+
+
+
+.hero p{
+
+    font-size:15px;
+
+}
+
+
+
+.navbar-brand{
+
+    font-size:22px;
+
+}
+
+
+
+}
